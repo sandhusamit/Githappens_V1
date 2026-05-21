@@ -70,7 +70,7 @@ function NavBar() {
           </a>
 
           <a
-            href="/Samit_Sandhu_SWE_Resume.pdf"
+            href="/Samit_Sandhu_SWE_Resume.docx.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="gh-nav-btn"
