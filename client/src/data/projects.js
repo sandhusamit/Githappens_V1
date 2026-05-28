@@ -148,7 +148,7 @@ export const projectDetails = [
     coverImage: mortanaCover,
 
     liveUrl: "",
-    githubUrl: "https://github.com/sandhusamit/Mortana_v1_ph1.git",
+    githubUrl: "https://github.com/sandhusamit/GitHappens_Mortana.git",
 
     developerOverview:
       "Mortana started as a Windows Forms CRM project and is being planned for a full rebuild in WPF. The goal is to approach it like a proper software engineering project using requirements engineering, UML, MVVM, database design, and system planning before implementation.",
