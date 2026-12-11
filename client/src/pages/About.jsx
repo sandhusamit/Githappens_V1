@@ -1,4 +1,5 @@
 import "../styles/About.css";
+import samitsandhu_pic from "../assets/samitsandhu_pic.png";
 
 export default function About() {
   return (
@@ -34,7 +35,7 @@ export default function About() {
         <div className="gh-founder-card">
             <div className="gh-founder-left">
             <div className="gh-founder-avatar">
-                <img src="./public/samitsandhu_pic.png" alt="Samit Sandhu" />
+              <img src={samitsandhu_pic} alt="Samit Sandhu" />
             </div>
             </div>
 
