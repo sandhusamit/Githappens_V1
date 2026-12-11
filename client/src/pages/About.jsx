@@ -34,7 +34,7 @@ export default function About() {
         <div className="gh-founder-card">
             <div className="gh-founder-left">
             <div className="gh-founder-avatar">
-                SS
+                <img src="./public/samitsandhu_pic.png" alt="Samit Sandhu" />
             </div>
             </div>
 
