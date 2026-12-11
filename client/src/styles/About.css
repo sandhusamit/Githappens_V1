@@ -173,9 +173,6 @@
   margin-bottom: 0.9rem;
 }
 
-/* ========================================================
-   FOUNDER
-======================================================== */
 
 /* ========================================================
    FOUNDER
@@ -357,12 +354,18 @@
 }
 
 @media (max-width: 750px) {
+
   .gh-founder-card {
-    flex-direction: column;
-    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .gh-founder-left {
+    justify-content: center;
   }
 
   .gh-founder-avatar {
+    width: 100%;
     max-width: 240px;
     aspect-ratio: 4 / 5;
   }
